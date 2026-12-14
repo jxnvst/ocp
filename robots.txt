@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /ext/
+
+Sitemap: https://www.onecompasspoint.com/sitemap.xml
