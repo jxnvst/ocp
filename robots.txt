@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /ext/
+Disallow: /watchers/
 
 Sitemap: https://www.onecompasspoint.com/sitemap.xml

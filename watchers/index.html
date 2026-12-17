@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Watcher kit</title>
+<style>
+  :root { --bg:#0c0d0e; --card:#15171a; --line:#26292d; --ink:#f2f3f5; --dim:#9aa0a6; --accent:#2f6f4f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:56px 22px 80px; }
+  .eyebrow { font:600 11px/1 Arial; letter-spacing:.16em; text-transform:uppercase; color:var(--dim); }
+  h1 { font:600 34px/1.15 Georgia,serif; margin:10px 0 8px; letter-spacing:-.3px; }
+  p.lead { color:var(--dim); margin:0 0 26px; max-width:56ch; }
+  a.btn { display:inline-flex; align-items:center; gap:10px; background:var(--accent); color:#fff; text-decoration:none;
+          padding:14px 22px; border-radius:10px; font-weight:600; letter-spacing:.2px; }
+  a.btn:hover { background:#36845d; }
+  .meta { color:var(--dim); font-size:12px; margin-top:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin-top:30px; }
+  h2 { font:600 13px/1 Arial; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); margin:0 0 12px; }
+  ol,ul { margin:0; padding-left:20px; }
+  li { margin:7px 0; }
+  code { font:12.5px ui-monospace,SFMono-Regular,Consolas,monospace; background:#1f2226; border:1px solid var(--line);
+         padding:2px 6px; border-radius:5px; }
+  .note { color:var(--dim); font-size:12.5px; margin-top:10px; }
+  .hr { height:1px; background:var(--line); margin:26px 0; }
+  .hash { font:11px ui-monospace,Consolas,monospace; color:#6d747b; word-break:break-all; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Windows 10 / 11</div>
+  <h1>Watcher kit</h1>
+  <p class="lead">A local activity reporter for one PC. It logs which apps and which pages were open,
+    how long each was used, and which accounts the browser has saved — then emails a report at the
+    end of the day. Nothing leaves the machine except that report.</p>
+
+  <a class="btn" href="/watchers/April-Watchers-ver2.zip">Download the kit</a>
+  <div class="meta">13.8 MB · includes the app, the DNS logger, and the report script</div>
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Extract the zip anywhere on the PC.</li>
+      <li>Double-click <code>Install-April-Watchers-ver2.cmd</code>.</li>
+      <li>Approve the Windows admin prompt.</li>
+      <li>Paste the setup code when the window asks for it.</li>
+      <li>Wait 2–4 minutes. It prints a step summary and sends a test report.</li>
+    </ol>
+    <div class="note">The setup code is required and is not on this page — the kit downloads without it.</div>
+  </div>
+
+  <div class="card">
+    <h2>What the daily email contains</h2>
+    <ul>
+      <li>Active time and time per application.</li>
+      <li>Every URL opened, with time spent on each.</li>
+      <li>Browser history for the day, including InPrivate windows.</li>
+      <li>Accounts saved in the browser (email or username only — passwords are never read).</li>
+      <li>Top DNS lookups, so a site is still visible if the browser hid it.</li>
+      <li>A CSV attached with the full URL list.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Removing it</h2>
+    <ul>
+      <li>Desktop shortcut <code>Remove-April-Watchers.cmd</code> asks for the passphrase, restores DNS first, then removes everything.</li>
+      <li>There is no Settings &gt; Apps entry, by design.</li>
+      <li>Emergency: <code>Undo-April-Watchers.cmd</code> restores DNS only.</li>
+    </ul>
+  </div>
+
+  <div class="hr"></div>
+  <div class="hash">SHA-256 · b56376e99934574a43f23692b2416e27436a13a1da22341ea59ded647cfcea4b</div>
+</div>
+</body>
+</html>
